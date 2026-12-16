@@ -19,7 +19,7 @@ I am a fresher learning data analysis. These projects show how I use data to ans
 - Central region had the lowest profit margin (7.92%)
 
 **Recommendation:** Cap discounts at 20%, and avoid discounts of 20% or more on Tables.
-[View dashboard](superstore_dashboard.pdf)
+[View dashboard](superstore_dashboard.png)
 
 ---
 
