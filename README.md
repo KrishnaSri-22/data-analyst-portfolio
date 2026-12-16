@@ -1,6 +1,6 @@
 # Data Analyst Portfolio
 
-**Your Name** | your.email@example.com | [LinkedIn](your-linkedin-link)
+**Burle Krishna Sri** | burlekrishnasri@gmail.com | 
 
 I am a fresher learning data analysis. These projects show how I use data to answer business questions.
 
@@ -20,7 +20,7 @@ I am a fresher learning data analysis. These projects show how I use data to ans
 
 **Recommendation:** Cap discounts at 20%, and avoid discounts of 20% or more on Tables.
 
-[View dashboard](your-google-sheet-link)
+[View dashboard](https://docs.google.com/spreadsheets/d/1Gsev2bSHAkC7WddxrLWigVNrATUjYzh-xKZWIzEpOw8/edit?usp=sharing)
 
 ---
 
