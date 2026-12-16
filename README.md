@@ -20,7 +20,7 @@ I am a fresher learning data analysis. These projects show how I use data to ans
 
 **Recommendation:** Cap discounts at 20%, and avoid discounts of 20% or more on Tables.
 
-[View dashboard](https://docs.google.com/spreadsheets/d/1Gsev2bSHAkC7WddxrLWigVNrATUjYzh-xKZWIzEpOw8/edit?usp=sharing)
+[View dashboard](https://docs.google.com/spreadsheets/d/e/2PACX-1vRcaNmFI9RnQ0ElVFK7nDXJ214GGMMz7FAbI9nMXSFYR8mjbypoXgx-rywFP1T8RqGSQ2ZezEDt8E8t/pubhtml?gid=1674510987&single=true)
 
 ---
 
